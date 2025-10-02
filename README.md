@@ -10,6 +10,12 @@ A Tinder-style quote rating app where you can swipe through inspirational quotes
 - Works on desktop and mobile
 - Track your likes and passes
 
+## V2 Features (Coming Soon)
+
+- 🎵 **Music Mode** - Swipe through song recommendations
+- 📚 **Books Mode** - Swipe through book quotes and recommendations
+- Separate buttons to switch between Quotes, Music, and Books modes
+
 ## How to Use
 
 1. Open the app
